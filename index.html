@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>500 baby brand colors</title>
+<meta name="claude:search" content="Color palette of 500 named colors with hex codes for a baby and mother products website, grouped into pinks, peaches, yellows, greens, blues, purples, neutrals, dusty boho tones, deep accents and themed colors. Click a swatch to copy its hex code.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff8f3;--ink:#3b2f3a;--mute:#7d6e7a;--card:#fff;--line:#e8d9d0;--accent:#d9587a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241c23;--ink:#f6ebef;--mute:#b9a7b2;--card:#2f252d;--line:#443641;--accent:#f08fa3}}
+:root[data-theme="dark"]{--bg:#241c23;--ink:#f6ebef;--mute:#b9a7b2;--card:#2f252d;--line:#443641;--accent:#f08fa3}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.4}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 18px 60px}
+h1{font-size:clamp(28px,5vw,42px);margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0;z-index:5}
+input{width:100%;max-width:420px;padding:12px 14px;font-size:16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+h2{font-size:22px;margin:36px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+button.sw{all:unset;cursor:pointer;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+button.sw:focus-visible{outline:2px solid var(--accent)}
+.c{height:84px}
+.t{padding:8px 10px}
+.nm{font-size:13px;font-weight:600;margin:0}
+.hx{font-size:12px;color:var(--mute);margin:2px 0 0;font-family:ui-monospace,monospace}
+.h,h2.h{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Baby brand color palette</h1>
+<p class="lead" id="lead"></p>
+<div class="bar"><input id="q" aria-label="Search colors" placeholder="Search by name or hex, e.g. pink or f4c2c2"></div>
+<div id="out"></div>
+</div>
+<script>
+var G=[
+["Pinks","Baby Pink f4c2c2;Blush ffd9dc;Rose Petal f8c8dc;Cotton Candy ffbcd9;Bubblegum ffc1cc;Flamingo f9a8c0;Peony f6b6c8;Powder Pink fadadd;Ballet Slipper f7cfd8;Pink Lemonade f9c5d1;Strawberry Milk f8b4c4;Rosewater f5d0d8;Petal Pink f4b8c9;Seashell Pink fde4e1;Tea Rose f4c0bd;Candy Floss fbb1c9;Sweet Pea f2b5c4;Rosy Cheeks f19cb0;Pink Sorbet f7a1b8;Carnation f5a3b7;Orchid Pink f2bdcd;Dusty Rose dcaeb2;Mauve Pink d9a5b3;Berry Blush e8a0b4;Rose Quartz f7cac9;Pink Champagne f1ddcf;Lotus Pink eab8c1;Cherry Blossom ffb7c5;Salmon Pink ff9aa2;Coral Blush f8a5a0;Watermelon Pink f78fa7;Hibiscus e8799a;Raspberry Cream e58aa5;Peachy Pink ffb3ab;Shell Pink f8d2d0;Rouge Mist e9b4b8;Bonbon Pink f5aec5;Taffy Pink f9bdd0;Sugar Plum Pink e8b4cc;Magnolia Pink f6dde4;Fairy Floss fcc6dc;Pink Gelato f9cfdc;Marshmallow Pink fcd5e0;Rosebud f3aab8;Sweetheart f4a6b8;Blushing Bride fbd3d8;Peppermint Pink f7b9c8;Camellia f0a8bc;Dolly Pink f2b2c3;Pink Dahlia ec9bb3"],
+["Peaches and corals","Peach ffdab9;Apricot Cream fbceb1;Soft Apricot f9d3b4;Peach Fuzz ffbe98;Melon f8c4a4;Cantaloupe ffbd88;Coral Reef f7a58f;Light Coral f4a09a;Salmon Mist f9b2a0;Papaya Whip ffe3c8;Creamsicle ffc59b;Nectarine ffb48a;Sherbet ffb98f;Tangerine Cream ffc48c;Sunset Peach f9b99a;Blush Peach f8cdbd;Warm Sand f2d0b9;Shell Coral f6bfb0;Persimmon Light f7a98b;Orange Sorbet ffbf7f;Marigold Cream ffd199;Honeydew Peach fcdcb8;Peach Parfait fcc9b0;Coral Candy f79d8c;Sunrise Coral f9a68f;Flamingo Coral f5917f;Guava f4978e;Rose Coral ef9a9a;Terracotta Light e5a78c;Clay Blush e0b4a0;Cinnamon Cream ddb9a1;Biscuit e8c4a3;Toasted Almond d9b99b;Caramel Cream e6c19c;Butterscotch Soft f0c987;Amber Glow f5be7a;Apricot Nectar f8c18c;Tangelo f9b27c;Mango Cream ffc87c;Pumpkin Cream f5b27e;Peach Blossom fbd0c0;Orange Blossom fdd9b8;Canyon Clay d9a58f;Rust Rose d99a8c;Sienna Mist d8a690;Ginger Cream e8b88a;Papaya f9b076;Cream Soda f5d2a9;Coral Silk f8b7a8;Peach Macaron fbc4ab"],
+["Yellows and creams","Buttercup fff0a8;Lemon Chiffon fffacd;Banana Cream fbeaa0;Sunshine ffe680;Daffodil ffe66d;Honey f6d27a;Vanilla Custard f6e7b0;Soft Butter fdf1b8;Cream fff6d9;Ivory fffbea;Champagne f7e7ce;Pale Sunflower fbe38e;Canary Light fff08a;Lemon Drop fff59d;Chamomile f9e79f;Golden Wheat f3dc9c;Straw f0dc82;Oat Milk efe3c6;Linen faf0e6;Eggshell f5efd9;Pearl Cream f3ebd5;Sand Dune e6d5b0;Barley e9d8a6;Hay f1e4a4;Corn Silk fff4c2;Baby Chick ffe97f;Duckling fde172;Custard f9e2a0;Pale Gold edd9a3;Meringue fbf2d0;Cheesecake f7ecc4;Biscotti ead9b5;Shortbread edd9ae;Sponge Cake f8e5a8;Lemon Meringue fbeea0;Moonlight Yellow f8f0b8;Candlelight f9e9a8;Warm Cream f8ecd0;Soft Ivory f6efe0;Natural Linen ece3d0;Almond Milk e8dcc4;Porridge e9dbb8;Beige Cloud e8dfcf;Wheat Field ebd9a8;Bee Wax e8cf8e;Mustard Milk e5cf7a;Sunbeam fee580;Dandelion fdd85c;Primrose f6e58d;Yellow Blossom fbe77a"],
+["Greens and mints","Mint Cream d4f1e4;Pistachio c5e1a5;Sage Green b2c7a8;Soft Sage c8d5b9;Eucalyptus a9c5b0;Seafoam b8e4d0;Pale Mint cdeedd;Spearmint 9fdcbf;Honeydew d8f0d2;Lime Sherbet d5ee9f;Pear d1e2a0;Matcha Milk c9dba0;Fern Mist b7d1a3;Meadow b5d99c;Spring Leaf a9d18e;Celery bddb9a;Apple Blossom d3e8c0;Dewdrop dcefd6;Green Tea c6d8a8;Olive Cream cdd3a0;Moss Light b0c093;Sage Whisper c0cdb4;Willow aebf9f;Clover a6c48a;Mint Julep c1e8d0;Jade Mist a8d5ba;Aloe b6dcc4;Cucumber c3dfb6;Garden Mint b4e1c8;Baby Green c2e8b8;Peapod b1d998;Lettuce c5e0a5;Fresh Mint a8e6cf;Icy Mint c9f0e0;Sea Glass a7d3c3;Lagoon Green 9ed2be;Sprout b9d98b;Verdant Mist 9fc9a0;Forest Frost 8fb99a;Basil 8db580;Pine Mist 94b8a4;Teal Green 83c5be;Mint Chip bde8d2;Granny Smith c4e08b;Pale Lime e0f0a8;Wasabi Cream d2e49a;Dusty Green a3b899;Herb Garden 9ab88a;Laurel b3c8a0;Evergreen Soft 7fa889"],
+["Blues and aquas","Baby Blue bfe0f5;Powder Blue b0e0e6;Sky Blue 9dd3f0;Cloud Blue c9e4f4;Ice Blue d6ecf7;Cornflower Mist 9db9e8;Periwinkle Light b5c4f0;Morning Sky a7d7f5;Pale Cerulean 9ccce6;Soft Denim 9db8d6;Bluebell a8c4ec;Forget Me Not 9ec1e8;Robin Egg a6dce0;Aqua Mist b3e6e2;Turquoise Milk 9fe0dc;Tiffany Soft 8fd6cf;Pool Water 8fd3e0;Lagoon Blue 7fc8e0;Ocean Spray a0d6e5;Sea Breeze b8e0e8;Arctic Blue c3e7f0;Frosted Blue d0e6f2;Winter Sky bcd8ee;Dusty Blue 9fb8cc;Slate Mist a9bccb;Steel Whisper b5c7d6;Misty Blue b8d0e0;Hydrangea a8bfe0;Blue Hour 9aa9d8;Lullaby Blue 9fb4e0;Moonstone Blue 9fc2d8;Denim Cream a4bfd5;Sapphire Mist 8fa8d0;Ocean Foam b0dde0;Cyan Cream a9e5ea;Aquamarine 9de3d2;Splash Blue 8ed1ee;Blue Lagoon 7ec8e3;Sky Whisper c2e1f5;Baby Boy Blue a3cdea;Nursery Blue b2d4ec;Cotton Sky cfe5f3;Dream Blue a5c8f0;Blue Jay 8cb4dc;Pale Sapphire 8ea9d8;Wave Crest 9bd4e4;Blue Hydrangea a0b8e8;Crystal Blue b5d8ec;Soft Teal 8ec9c9;Ice Aqua c4f0ee"],
+["Lavenders and purples","Lavender e6e0f8;Lilac d8c8ee;Wisteria cbb8e6;Soft Violet c9b6e4;Pale Amethyst d3bfe8;Lavender Mist e0d8f2;Orchid Mist e3c9ec;Mauve c9a9c6;Heather c0aed4;Iris b9b0e4;Periwinkle Dream bfbff0;Sweet Lavender d4c4ea;Lilac Cream dccdee;Violet Whisper ddd0ee;Grape Soda c3a8dc;Plum Blossom d8b4d8;Thistle d8bfd8;Sugar Plum cfa8d0;Lavender Blush f0e4f2;Cloud Lilac e4daf0;Hyacinth bfa8e0;Amethyst Cream c8b0e0;Purple Haze b9a4d4;Dreamy Purple b8a0d8;Violet Ice d8d0f0;Lilac Whisper e0d4f0;Opal Purple cab8e0;Iris Cream c4b8e8;Moonlit Lilac cdc0e6;Parma Violet c8a8e0;Candy Violet d0a8e4;Pale Orchid dcb8e4;Fairy Lilac e2ccec;Mulberry Milk c4a0c0;Pastel Purple c8a8d8;Crocus c8b0e8;Delphinium b8b0e0;Veronica b8a8e8;Lavender Fog d0c8e0;Purple Cream dccae0;Berry Lavender c6a4d0;Wild Orchid d4a8d0;Rosy Lilac e0b8d8;Pink Lavender e8c8e4;Vapor Lilac d6c6ec;Lupine bca4dc;Aster b4a8e0;Quartz Violet c4b4d8;Lilac Haze d4c4dc;Violet Sorbet cdb4e8"],
+["Neutrals and whites","White Cloud fdfdfb;Milk f9f6f0;Snow fffafa;Pearl White f8f6f0;Porcelain f4efe6;Ivory Mist f6f1e4;Oatmeal e6dcc8;Latte d9c7ae;Cappuccino cdb79e;Mocha Milk bfa58a;Sand e2d3b8;Dune d6c3a4;Taupe Light c8b8a6;Greige d1c7b8;Stone cbc3b6;Pebble beb6aa;Dove Grey d7d3cd;Cloud Grey e1dfdc;Mist Grey dcdad6;Silver Lining cfcdc8;Soft Charcoal 8e8a86;Warm Grey b5aea5;Fog e4e2de;Cashmere d8c9b8;Biscuit Beige ddc9a8;Almond d7c3a3;Nude e3c9b4;Blush Nude e8cfc0;Rose Beige d9bfb2;Sandstone d3bd9f;Camel Cream cfb48e;Hazelnut Cream c7a98a;Walnut Milk b99a7a;Coffee Cream b08e70;Chai c3a27f;Toast d0b08a;Wheat Beige e6d2ae;Parchment efe3c8;Bone e8dfcc;Cotton eae4d6;Alabaster ede8dc;Chalk f0ece2;Feather f1ece4;Whisper White f5f0e8;Linen Cream efe6d6;Soft Taupe b8a898;Mushroom b2a698;Driftwood bfae98;Clay Grey b5a898;Graphite Soft 9c9892"],
+["Dusty boho tones","Dusty Pink d4a5a5;Old Rose c99aa0;Muted Rose c4909a;Dusty Mauve b88e9a;Mulberry Cream b58497;Antique Rose c88a94;Terracotta Dust cf8f78;Burnt Peach d89a82;Rust Cream c98a6e;Cinnamon Rose c18a78;Clay Rose c4968a;Desert Rose d8a79a;Adobe d2a28a;Boho Blush deb0a8;Sunbaked Clay c8977e;Sand Rose d6b0a0;Amber Dust d0a070;Ochre Cream d4b070;Honey Mustard d9b25e;Golden Dust d2b068;Olive Dust b8b078;Sage Dust a8b890;Eucalyptus Dust 9fb4a0;Moss Dust 98a888;Pine Dust 8aa090;Teal Dust 88aaa4;Denim Dust 8fa8b8;Slate Blue Dust 8e9fb8;Lavender Dust a8a0c0;Plum Dust a890a8;Berry Dust a8808e;Wine Cream b0707e;Rosewood b88088;Cocoa Rose a8787a;Mocha Rose b08a84;Nutmeg a88070;Chestnut Cream a07868;Cedar Mist 9a7060;Sepia Soft a08c78;Tea Stain c0a888;Dried Lavender 9c94b0;Dried Sage a0ac90;Wheat Dust ccb890;Sandalwood bc9c80;Pecan b09070;Tobacco Soft a89078;Dusk Pink c8a0b0;Twilight Mauve a89cb4;Smoky Rose b8989c;Faded Coral d49a90"],
+["Deep accents for buttons and links","Berry Pink d6568a;Raspberry c9446e;Rose Red c8506c;Cherry Pop d4385a;Watermelon f0546c;Hot Blush e8688a;Fuchsia Soft d060a0;Magenta Berry b8447c;Orchid Deep a85098;Plum a0508c;Grape 8a56a8;Violet 8060b8;Indigo Soft 6a68b8;Cornflower Deep 5f7fd0;Sky Deep 4a90d8;Ocean 3a8fc0;Teal 2e9aa0;Turquoise 30b0b0;Sea Green 3aa890;Mint Deep 48b890;Emerald Soft 3aa070;Leaf Green 5aa860;Grass 6cb060;Lime 90c050;Citrus a8c840;Sunflower f0c030;Marigold f0b020;Amber f0a030;Tangerine f08c30;Carrot f08040;Pumpkin e8703a;Coral Red e86858;Tomato e05848;Brick c05848;Terracotta Deep b86048;Copper b87040;Bronze a87c40;Gold c8a040;Honey Gold d0a838;Olive 8c9040;Moss 708848;Forest 4c7850;Spruce 3c6860;Lagoon Deep 3c7c88;Denim 4c6c98;Navy Soft 3c4c78;Midnight Plum 5c3c68;Cocoa 6c4c44;Espresso Soft 5c4038;Charcoal 4a4650"],
+["Nursery themes","Rainbow Pink ffb3c6;Rainbow Orange ffc09f;Rainbow Yellow ffee93;Rainbow Green adf7b6;Rainbow Blue a0ced9;Rainbow Purple cdb4db;Unicorn Pink ffc8dd;Unicorn Blue bde0fe;Unicorn Lilac d0b8e8;Mermaid Teal 9ee6e0;Mermaid Pink f8bbd0;Fairy Dust f5e0ff;Cloud Nine e8f0ff;Starlight fff8dc;Moonbeam f0f0e0;Sunrise Gold ffd8a8;Sunset Pink ffb0a8;Twilight Blue 9ab0e0;Midnight Dream 6c78b0;Bunny Cream faf0e0;Teddy Bear c9a67c;Honey Bear e2b66f;Panda Grey d8d8d4;Lamb Wool f4efe4;Duckling Yellow fee37a;Froggy Green 9fd48a;Kitty Pink ffc6d0;Puppy Brown c0a080;Elephant Grey bcc0c8;Giraffe Gold e8c070;Dino Green 98cc88;Whale Blue 88b8d8;Butterfly Blue a8d0f0;Ladybug Red e86a70;Bumblebee Yellow f8d850;Cupcake Pink fbc0d0;Cookie Dough e5c9a0;Ice Cream Mint b8ecd8;Lollipop Berry e888b0;Jelly Bean Peach ffb89a;Gumdrop Green a8e0b0;Candy Cane ff8fa3;Sprinkle Blue 90c8f0;Pancake f0d8b0;Strawberry Cream fcc8d0;Blueberry Cream b0b8e8;Peach Cobbler f4c4a0;Lemon Tart f8e888;Blackberry Milk c0a0c8;Cocoa Cream d0b8a8"]
+];
+var out=document.getElementById("out"),n=0,seen={};
+G.forEach(function(g){
+ var h=document.createElement("h2");h.textContent=g[0];out.appendChild(h);
+ var d=document.createElement("div");d.className="grid";
+ g[1].split(";").forEach(function(s){
+  var k=s.lastIndexOf(" "),name=s.slice(0,k),hex="#"+s.slice(k+1).toUpperCase();
+  if(seen[name])return;seen[name]=1;n++;
+  var b=document.createElement("button");b.className="sw";b.type="button";b.dataset.k=(name+" "+hex).toLowerCase();
+  var c=document.createElement("div");c.className="c";c.style.background=hex;
+  var t=document.createElement("div");t.className="t";
+  var p=document.createElement("p");p.className="nm";p.textContent=name;
+  var x=document.createElement("p");x.className="hx";x.textContent=hex;
+  t.appendChild(p);t.appendChild(x);b.appendChild(c);b.appendChild(t);
+  b.addEventListener("click",function(){
+   try{navigator.clipboard.writeText(hex).then(function(){x.textContent="Copied";setTimeout(function(){x.textContent=hex},900)},function(){})}catch(e){}
+  });
+  d.appendChild(b);
+ });
+ out.appendChild(d);
+});
+document.getElementById("lead").textContent=n+" named colors with hex codes. Click a swatch to copy its code.";
+document.getElementById("q").addEventListener("input",function(e){
+ var q=e.target.value.toLowerCase().trim().replace("#","");
+ document.querySelectorAll(".sw").forEach(function(c){c.classList.toggle("h",!!q&&c.dataset.k.indexOf(q)<0)});
+ document.querySelectorAll(".grid").forEach(function(g){g.previousSibling.classList.toggle("h",!!q&&!g.querySelector(".sw:not(.h)"))});
+});
+</script>
+</body>
+</html>
